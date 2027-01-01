@@ -1,0 +1,97 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: #f3f4f6;
+  color: #1f2937;
+}
+
+.app { min-height: 100vh; }
+.container { max-width: 800px; margin: 0 auto; padding: 24px 16px; }
+header { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+h1 { color: #4f46e5; }
+
+section {
+  background: #fff;
+  border-radius: 10px;
+  padding: 16px 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+section h2 { margin-top: 0; font-size: 1.15rem; }
+
+.row { display: flex; gap: 12px; flex-wrap: wrap; justify-content: center; }
+
+input {
+  padding: 8px 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  background: #4f46e5;
+  color: #fff;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+button:hover { background: #4338ca; }
+button.danger { background: #dc2626; }
+button.danger:hover { background: #b91c1c; }
+
+.card {
+  flex: 1 1 180px;
+  text-align: center;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 12px;
+}
+.card h2 { font-size: 1rem; }
+.count { font-size: 2.2rem; font-weight: bold; margin: 8px 0; }
+
+.greeting { color: #059669; }
+
+.form { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 12px; }
+.form input { flex: 1 1 140px; }
+
+.student {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #e5e7eb;
+  padding: 10px 0;
+}
+.student span { display: block; font-size: 0.9rem; color: #6b7280; }
+
+button.secondary { background: #e5e7eb; color: #1f2937; }
+button.secondary:hover { background: #d1d5db; }
+.actions { display: flex; gap: 8px; }
+.form.edit { margin: 0 12px 0 0; flex: 1; }
+.muted { color: #6b7280; font-size: 0.9rem; }
+
+/* Todo list */
+.filters { display: flex; gap: 8px; align-items: center; margin-bottom: 8px; }
+.filters button { text-transform: capitalize; padding: 6px 12px; }
+.filters .muted { margin-left: auto; }
+.todos { list-style: none; padding: 0; margin: 0; }
+.todo {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 8px 0; border-bottom: 1px solid #e5e7eb;
+}
+.todo label { display: flex; gap: 8px; align-items: center; cursor: pointer; }
+.todo label.done { text-decoration: line-through; color: #9ca3af; }
+
+/* Dark theme: applied when App's "theme" state is "dark" */
+.app.dark { background: #111827; color: #e5e7eb; }
+.app.dark section { background: #1f2937; box-shadow: none; }
+.app.dark h1 { color: #a5b4fc; }
+.app.dark input { background: #374151; color: #e5e7eb; border-color: #4b5563; }
+.app.dark .card, .app.dark .student, .app.dark .todo { border-color: #374151; }
+.app.dark .student span, .app.dark .muted { color: #9ca3af; }
+.app.dark button.secondary { background: #374151; color: #e5e7eb; }
+.app.dark button.secondary:hover { background: #4b5563; }
+.app.dark .greeting { color: #34d399; }
